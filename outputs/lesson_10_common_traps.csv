@@ -1,0 +1,16 @@
+trap,variant,metric,value,note
+leakage,seasonal indices from FULL series (leaky),mean MAPE % over rolling origins,1.347,"12 origins, 56-day horizon; indices saw the holdout"
+leakage,seasonal indices from train only (honest),mean MAPE % over rolling origins,1.3547,same trend fit; only the indices differ
+leakage,leakage optimism (honest - leaky),MAPE points,0.0077,positive = leakage flattered the backtest
+edge_effects,centred 7-day MA missing days (daily),days with no trend,6,3 at each end; classical residual undefined there
+edge_effects,2x12 centred MA missing months,months with no trend,12,6 at each end of the 60-month series
+edge_effects,trailing-7 trend error on last day,PKR vs planted trend,-1604.79,trailing average lags a rising trend
+edge_effects,STL trend MAE on first/last 3 days,PKR vs planted trend,1533.92,STL estimates edges instead of leaving them blank
+model_choice,"monthly additive residual std, first half",PKR,273520.42,additive model on a growing series
+model_choice,"monthly additive residual std, second half",PKR,293596.8,PKR spread grows with level; additive assumes it cannot
+model_choice,"monthly additive residual CV, first half",% of mean revenue,2.0594,relative spread is the honest comparison
+model_choice,"monthly additive residual CV, second half",% of mean revenue,1.8285,CV alone does not convict additive here - see guide
+model_choice,"monthly multiplicative residual std, 1st half",% (factor-1),1.8061,multiplicative matches the planted structure
+model_choice,"monthly multiplicative residual std, 2nd half",% (factor-1),1.803,stable across halves = right model family
+model_choice,daily multiplicative Saturday factor,factor,1.130416,"daily truth is additive +62,000 PKR; factor drifts as trend grows"
+model_choice,daily multiplicative residual std,% (factor-1),1.9179,compare additive residual std in Lesson 01

@@ -1,0 +1,381 @@
+{
+  "headline": {
+    "business": "Cedar Counter (fictional, SAMPLE)",
+    "daily_range": [
+      "2024-01-01",
+      "2026-12-31"
+    ],
+    "daily_rows": 1096,
+    "monthly_range": [
+      "2022-01",
+      "2026-12"
+    ],
+    "monthly_rows": 60,
+    "daily_total_revenue_pkr": 553413100,
+    "daily_mean_revenue_pkr": 504938.96,
+    "monthly_total_revenue_pkr": 884260200,
+    "db_rows": [
+      1096,
+      60
+    ],
+    "lessons": 10,
+    "daily_residual_std": 9156.0441,
+    "daily_residual_std_no_outliers": 8398.9575,
+    "weekly_index_max_abs_error": 3123.0813,
+    "weekly_indices_recovered": [
+      -38543.7,
+      -31415.06,
+      -18011.35,
+      -6621.7,
+      13531.86,
+      65123.08,
+      15936.85
+    ],
+    "monthly_index_max_abs_error": 0.0284,
+    "monthly_indices_recovered": [
+      0.896283,
+      0.869357,
+      0.954851,
+      0.969742,
+      0.999505,
+      1.046113,
+      1.045452,
+      1.045314,
+      1.023572,
+      0.990626,
+      1.020744,
+      1.138441
+    ],
+    "monthly_residual_factor_std": 0.018,
+    "trailing7_trend_mae": 3008.1749,
+    "trailing7_trend_bias": -71.5435,
+    "centered7_trend_mae": 3010.444,
+    "centered7_trend_bias": 414.3365,
+    "trailing28_trend_mae": 2080.294,
+    "trailing28_trend_bias": -1768.9655,
+    "centered28_trend_mae": 1588.3488,
+    "centered28_trend_bias": 421.1902,
+    "centered7_edge_nan": 6,
+    "centered12_monthly_edge_nan": 12,
+    "saturday_index_recovered": 65123.0813,
+    "december_index_recovered": 1.1384,
+    "december_index_planted": 1.1512,
+    "weekday_mean_range_raw": 104084.6534,
+    "weekday_mean_range_deseasonalised": 629.6597,
+    "daily_variance_raw": 3771571755.6264,
+    "daily_variance_deseasonalised": 2697627199.2323,
+    "daily_variance_residual": 83833142.7327,
+    "variance_explained_by_seasonal_pct": 28.4747,
+    "variance_explained_by_trend_seasonal_pct": 97.7772,
+    "acf_daily_lag1": -0.2117,
+    "acf_daily_lag7": -0.0237,
+    "acf_daily_clean_lag1": -0.1685,
+    "acf_daily_clean_lag7": 0.0091,
+    "acf_monthly_lag1": 0.0087,
+    "acf_monthly_lag12": -0.1327,
+    "ljung_box": {
+      "daily_lag7": {
+        "q": 189.7696,
+        "p_value": 1.6786165362340992e-37
+      },
+      "daily_lag14": {
+        "q": 193.1455,
+        "p_value": 1.3751046897820629e-33
+      },
+      "daily_lag28": {
+        "q": 212.5928,
+        "p_value": 2.7703953629622503e-30
+      },
+      "daily_no_outliers_lag7": {
+        "q": 148.4632,
+        "p_value": 8.534879322781036e-29
+      },
+      "daily_no_outliers_lag14": {
+        "q": 151.152,
+        "p_value": 4.228082250842255e-25
+      },
+      "daily_no_outliers_lag28": {
+        "q": 163.0427,
+        "p_value": 5.2753676687808356e-21
+      },
+      "monthly_lag12": {
+        "q": 14.1416,
+        "p_value": 0.29175482618005083
+      },
+      "monthly_lag24": {
+        "q": 24.9126,
+        "p_value": 0.41052399574302956
+      }
+    },
+    "ljung_box_statsmodels_daily": {
+      "lag7": {
+        "q": 189.7696,
+        "p_value": 1.6786165362341226e-37
+      },
+      "lag14": {
+        "q": 193.1455,
+        "p_value": 1.3751046897820626e-33
+      },
+      "lag28": {
+        "q": 212.5928,
+        "p_value": 2.770395362962251e-30
+      }
+    },
+    "daily_residual_skew": 0.9626,
+    "daily_residual_excess_kurtosis": 4.3376,
+    "largest_residual_dates": [
+      "2024-04-20",
+      "2024-08-31",
+      "2024-12-14",
+      "2025-08-09",
+      "2026-04-04",
+      "2026-11-28"
+    ],
+    "planted_outlier_dates": [
+      "2024-04-20",
+      "2024-08-31",
+      "2024-12-14",
+      "2025-08-09",
+      "2026-04-04",
+      "2026-11-28"
+    ],
+    "acf_planted_noise_lag1": -0.0022,
+    "acf_planted_noise_lag7": 0.0141,
+    "ljung_box_planted_noise_lag14": {
+      "q": 8.7018,
+      "p_value": 0.849668536620941
+    },
+    "snaive_daily": {
+      "mae": 8609.464285714286,
+      "rmse": 11919.3275667236,
+      "mape_pct": 1.4291024614380148,
+      "bias": -1196.607142857143
+    },
+    "naive_daily": {
+      "mae": 27889.464285714286,
+      "rmse": 38543.91014062496,
+      "mape_pct": 4.516034118843691,
+      "bias": 14903.392857142857
+    },
+    "mean_daily": {
+      "mae": 27206.045918367345,
+      "rmse": 35773.913216710505,
+      "mape_pct": 4.4812550232957165,
+      "bias": 4031.250000000017
+    },
+    "snaive_monthly": {
+      "mae": 1599466.6666666667,
+      "rmse": 1670415.3759868632,
+      "mape_pct": 9.067261786848162,
+      "bias": 1599466.6666666667
+    },
+    "naive_monthly": {
+      "mae": 1466641.6666666667,
+      "rmse": 1876624.4036833795,
+      "mape_pct": 8.806081324581271,
+      "bias": -983391.6666666666
+    },
+    "stl_weekly_indices": [
+      -38107.65,
+      -30813.2,
+      -17926.64,
+      -6362.09,
+      12970.64,
+      63983.59,
+      16255.34
+    ],
+    "stl_saturday_index": 63983.589,
+    "stl_weekly_max_abs_error": 1983.589,
+    "classical_saturday_error": 3123.0813,
+    "stl_saturday_error": 1983.589,
+    "stl_residual_std": 8749.8608,
+    "stl_trend_edge_mae": 1533.9243,
+    "stl_monthly_december_factor": 1.1562,
+    "decomp_forecast_daily": {
+      "mae": 6466.250754354368,
+      "rmse": 10825.418205039532,
+      "mape_pct": 1.071009826735037,
+      "bias": 586.1879260616053
+    },
+    "decomp_forecast_monthly": {
+      "mae": 276894.6996281136,
+      "rmse": 338390.1404927194,
+      "mape_pct": 1.5609307803193755,
+      "bias": 5111.485288754881
+    },
+    "forecast_daily_first": 601154.3282,
+    "forecast_monthly_total": 211652362.1765,
+    "actual_monthly_holdout_total": 211713700.0,
+    "leakage_origins": 12,
+    "leakage_mape_leaky": 1.347,
+    "leakage_mape_honest": 1.3547,
+    "edge_trailing7_last_day_error": -1604.7857,
+    "monthly_additive_resid_cv_early_pct": 2.0594,
+    "monthly_additive_resid_cv_late_pct": 1.8285,
+    "monthly_mult_resid_std_early_pct": 1.8061,
+    "monthly_mult_resid_std_late_pct": 1.803,
+    "monthly_additive_resid_std_early_pkr": 273520.418,
+    "monthly_additive_resid_std_late_pkr": 293596.7985,
+    "daily_mult_saturday_factor": 1.1304,
+    "daily_mult_resid_std_pct": 1.9179
+  },
+  "lessons": {
+    "lesson_01_classical_additive": {
+      "title": "Classical additive decomposition",
+      "question": "Split daily revenue into trend + weekly seasonal + residual",
+      "concept": "2x7-style centred MA (odd period), detrended weekday means, indices normalised to sum 0",
+      "rows": 1096,
+      "columns": [
+        "date",
+        "weekday",
+        "revenue_pkr",
+        "trend_cma7_pkr",
+        "seasonal_pkr",
+        "residual_pkr",
+        "reconstructed_pkr",
+        "planted_trend_pkr",
+        "planted_seasonal_pkr"
+      ]
+    },
+    "lesson_02_multiplicative": {
+      "title": "Multiplicative decomposition",
+      "question": "Split monthly revenue into trend x seasonal x residual",
+      "concept": "2x12 centred MA, ratio-to-trend month means, indices mean 1",
+      "rows": 60,
+      "columns": [
+        "month",
+        "month_name",
+        "revenue_pkr",
+        "trend_cma12_pkr",
+        "seasonal_factor",
+        "residual_factor",
+        "reconstructed_pkr",
+        "planted_trend_pkr",
+        "planted_seasonal_factor"
+      ]
+    },
+    "lesson_03_centered_moving_average": {
+      "title": "Centred moving-average trend",
+      "question": "Why the trend filter must be centred, and what trailing costs",
+      "concept": "Trailing vs centred 7/28-day MA scored against planted trend",
+      "rows": 1096,
+      "columns": [
+        "date",
+        "revenue_pkr",
+        "trailing7_pkr",
+        "centered7_pkr",
+        "trailing28_pkr",
+        "centered28_pkr",
+        "planted_trend_pkr",
+        "trailing7_error_pkr",
+        "centered7_error_pkr"
+      ]
+    },
+    "lesson_04_seasonal_indices": {
+      "title": "Seasonal indices (weekly + monthly)",
+      "question": "Recovered indices vs the planted ground truth",
+      "concept": "Index recovery error in PKR / factor points",
+      "rows": 19,
+      "columns": [
+        "series",
+        "phase",
+        "recovered_index",
+        "planted_index",
+        "error"
+      ]
+    },
+    "lesson_05_detrend_deseasonalise": {
+      "title": "Detrending & deseasonalising",
+      "question": "Remove one component at a time and measure what is left",
+      "concept": "Variance reduction; weekday-mean range before/after",
+      "rows": 1096,
+      "columns": [
+        "date",
+        "weekday",
+        "revenue_pkr",
+        "deseasonalised_pkr",
+        "detrended_pkr",
+        "trend_cma7_pkr"
+      ]
+    },
+    "lesson_06_residual_diagnostics": {
+      "title": "Residual diagnostics",
+      "question": "Is anything systematic left in the residuals?",
+      "concept": "Hand-rolled ACF + Ljung-Box, cross-checked vs statsmodels",
+      "rows": 28,
+      "columns": [
+        "lag",
+        "acf_daily_residual",
+        "acf_daily_residual_no_outliers",
+        "acf_monthly_residual"
+      ]
+    },
+    "lesson_07_seasonal_naive": {
+      "title": "Seasonal-naive baseline",
+      "question": "The baseline every fancier forecast must beat",
+      "concept": "Holdout MAE/RMSE/MAPE: seasonal naive vs naive vs mean",
+      "rows": 68,
+      "columns": [
+        "series",
+        "step",
+        "period",
+        "actual_pkr",
+        "seasonal_naive_pkr",
+        "naive_last_pkr",
+        "mean_forecast_pkr"
+      ]
+    },
+    "lesson_08_stl_robust": {
+      "title": "STL robust decomposition",
+      "question": "Does robust STL resist the planted Saturday promos?",
+      "concept": "statsmodels STL (robust) vs classical, vs planted truth",
+      "rows": 1096,
+      "columns": [
+        "date",
+        "revenue_pkr",
+        "classical_trend_pkr",
+        "classical_seasonal_pkr",
+        "classical_residual_pkr",
+        "stl_trend_pkr",
+        "stl_seasonal_pkr",
+        "stl_residual_pkr",
+        "planted_seasonal_pkr",
+        "is_planted_outlier"
+      ]
+    },
+    "lesson_09_decomposition_forecast": {
+      "title": "Decomposition-based forecast",
+      "question": "Trend extrapolation + seasonal indices vs seasonal naive",
+      "concept": "56-day and 12-month holdout forecasts, honest errors",
+      "rows": 68,
+      "columns": [
+        "series",
+        "step",
+        "period",
+        "actual_pkr",
+        "decomposition_forecast_pkr",
+        "seasonal_naive_pkr",
+        "abs_error_decomposition_pkr",
+        "abs_error_seasonal_naive_pkr"
+      ]
+    },
+    "lesson_10_common_traps": {
+      "title": "Common traps",
+      "question": "Leakage, edge effects, additive-vs-multiplicative choice",
+      "concept": "Each trap measured in PKR / MAPE points, not just described",
+      "rows": 15,
+      "columns": [
+        "trap",
+        "variant",
+        "metric",
+        "value",
+        "note"
+      ]
+    }
+  },
+  "raw_row_counts": {
+    "daily_revenue_SAMPLE.csv": 1096,
+    "monthly_revenue_SAMPLE.csv": 60,
+    "ground_truth_SAMPLE.csv": 1156
+  }
+}
